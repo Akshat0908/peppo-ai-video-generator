@@ -73,7 +73,7 @@ export default function Home() {
     setCurrentVideo(tempVideo)
 
     try {
-      const response = await fetch('/api/generate-stability', {
+      const response = await fetch('/api/generate', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
